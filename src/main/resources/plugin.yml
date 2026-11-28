@@ -1,0 +1,20 @@
+name: BuckshotRoulette
+version: '1.0.0'
+main: com.example.buckshot.BuckshotPlugin
+api-version: '26.3'
+description: Minigame Buckshot Roulette multiplayer untuk Paper 26.3
+
+commands:
+  buckshot:
+    description: Perintah utama minigame Buckshot Roulette
+    usage: /buckshot <join|leave|start|stop|status|setlobby|addseat|clearseats|seats>
+    aliases: [bs, roulette]
+    permission: buckshot.play
+
+permissions:
+  buckshot.play:
+    description: Mengizinkan pemain bergabung dan bermain Buckshot Roulette
+    default: true
+  buckshot.admin:
+    description: Mengizinkan admin mengelola arena dan menghentikan permainan
+    default: op

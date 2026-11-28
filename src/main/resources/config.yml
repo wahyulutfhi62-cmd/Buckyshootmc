@@ -1,0 +1,27 @@
+# Konfigurasi Buckshot Roulette (Paper 26.3)
+game:
+  min-players: 2
+  max-players: 8
+  max-health: 4
+  min-shells: 3
+  max-shells: 8
+  items-per-round: 2
+  max-items-per-player: 8
+
+# Dukungan Resource Pack (CustomModelDataComponent - Paper 26.3)
+# Set enabled: true untuk memasang float & string custom_model_data pada setiap item
+resource-pack:
+  enabled: true
+  custom-model-data:
+    shotgun: 1001
+    magnifying_glass: 1002
+    handsaw: 1003
+    handcuffs: 1004
+    cigarette: 1005
+    beer: 1006
+    inverter: 1007
+    adrenaline: 1008
+
+# Lokasi arena (diisi otomatis lewat /buckshot setlobby dan /buckshot addseat)
+arena:
+  seats: []
