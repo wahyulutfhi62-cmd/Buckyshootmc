@@ -32,7 +32,7 @@ public class ItemFactory {
                     .decoration(TextDecoration.BOLD, true));
 
             List<Component> lore = type.getLoreLines().stream()
-                    .map(line -> Component.text(line, NamedTextColor.GRAY)
+                    .<Component>map(line -> Component.text(line, NamedTextColor.GRAY)
                             .decoration(TextDecoration.ITALIC, false))
                     .toList();
             meta.lore(lore);
